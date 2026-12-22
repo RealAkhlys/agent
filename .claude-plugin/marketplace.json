@@ -1,0 +1,31 @@
+{
+  "name": "custom-agent-skills",
+  "owner": {
+    "name": "akhlys"
+  },
+  "description": "A curated pack of 15 reusable Agent Skills, including 4 tool-backed Python skills.",
+  "plugins": [
+    {
+      "name": "agent-skills-pack",
+      "description": "All 15 workflow, review, taste, adversarial, and Python tool-backed skills.",
+      "source": "./",
+      "skills": [
+        "./skills/anti-slop-taste-enforcer",
+        "./skills/blast-radius-mapper",
+        "./skills/context-budget-compressor",
+        "./skills/git-hotspot-forensics",
+        "./skills/log-signature-dedup",
+        "./skills/overnight-failure-clusterer",
+        "./skills/pre-mortem-adversary",
+        "./skills/second-order-simulator",
+        "./skills/secret-hygiene-auditor",
+        "./skills/self-critique-simplifier",
+        "./skills/silent-regression-detective",
+        "./skills/skill-writer",
+        "./skills/socratic-design-refiner",
+        "./skills/tdd-enforcer",
+        "./skills/visual-verification-loop"
+      ]
+    }
+  ]
+}
